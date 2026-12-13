@@ -1,0 +1,14 @@
+.idea/
+.run/
+*.iml
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.log
+.pytest_cache/
